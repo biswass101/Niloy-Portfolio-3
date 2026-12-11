@@ -120,7 +120,7 @@ export const projects: Project[] = [
     description:
       "Video streaming platform for sharing and discovering poetry, featuring user profiles, video uploads, and interactive features.",
     tech: ["React.js", "Node.js", "JWT", "Cloudinary"],
-    live: "https://shayeri.niloybiswass.xyz",
+    live: "https://shayericollection.vercel.app",
     github: "https://github.com/biswass101/Shayeri-Collection-Client.git",
     year: "2026",
     images: [
